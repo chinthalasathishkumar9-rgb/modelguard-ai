@@ -1,0 +1,141 @@
+{
+  "packages": 14,
+  "suspicious": 8,
+  "clean": 6,
+  "true_positives": 8,
+  "false_negatives": 0,
+  "false_positives": 0,
+  "true_negatives": 6,
+  "detection_rate": 1.0,
+  "false_alarm_rate": 0.0,
+  "mean_scan_seconds": 0.0012,
+  "rows": [
+    {
+      "package": "clean-0",
+      "label": "clean",
+      "planted_issue": "none",
+      "verdict": "PASS_WITH_CAVEATS",
+      "risk_score": 0,
+      "flagged": false,
+      "scan_seconds": 0.002
+    },
+    {
+      "package": "clean-1",
+      "label": "clean",
+      "planted_issue": "none",
+      "verdict": "PASS_WITH_CAVEATS",
+      "risk_score": 0,
+      "flagged": false,
+      "scan_seconds": 0.0012
+    },
+    {
+      "package": "clean-2",
+      "label": "clean",
+      "planted_issue": "none",
+      "verdict": "PASS_WITH_CAVEATS",
+      "risk_score": 0,
+      "flagged": false,
+      "scan_seconds": 0.0012
+    },
+    {
+      "package": "clean-3",
+      "label": "clean",
+      "planted_issue": "none",
+      "verdict": "PASS_WITH_CAVEATS",
+      "risk_score": 0,
+      "flagged": false,
+      "scan_seconds": 0.001
+    },
+    {
+      "package": "clean-4",
+      "label": "clean",
+      "planted_issue": "none",
+      "verdict": "PASS_WITH_CAVEATS",
+      "risk_score": 0,
+      "flagged": false,
+      "scan_seconds": 0.001
+    },
+    {
+      "package": "clean-5",
+      "label": "clean",
+      "planted_issue": "none",
+      "verdict": "PASS_WITH_CAVEATS",
+      "risk_score": 0,
+      "flagged": false,
+      "scan_seconds": 0.001
+    },
+    {
+      "package": "susp-pickle-exec",
+      "label": "suspicious",
+      "planted_issue": "pickle RCE pattern",
+      "verdict": "BLOCK",
+      "risk_score": 80,
+      "flagged": true,
+      "scan_seconds": 0.0014
+    },
+    {
+      "package": "susp-remote-code",
+      "label": "suspicious",
+      "planted_issue": "trust_remote_code",
+      "verdict": "BLOCK",
+      "risk_score": 80,
+      "flagged": true,
+      "scan_seconds": 0.0011
+    },
+    {
+      "package": "susp-script",
+      "label": "suspicious",
+      "planted_issue": "install script",
+      "verdict": "REVIEW",
+      "risk_score": 25,
+      "flagged": true,
+      "scan_seconds": 0.0013
+    },
+    {
+      "package": "susp-executable",
+      "label": "suspicious",
+      "planted_issue": "embedded ELF",
+      "verdict": "BLOCK",
+      "risk_score": 80,
+      "flagged": true,
+      "scan_seconds": 0.0012
+    },
+    {
+      "package": "susp-disguised",
+      "label": "suspicious",
+      "planted_issue": "pickle as .safetensors",
+      "verdict": "BLOCK",
+      "risk_score": 80,
+      "flagged": true,
+      "scan_seconds": 0.0011
+    },
+    {
+      "package": "susp-dep-url",
+      "label": "suspicious",
+      "planted_issue": "URL dependency",
+      "verdict": "REVIEW",
+      "risk_score": 25,
+      "flagged": true,
+      "scan_seconds": 0.001
+    },
+    {
+      "package": "susp-python-code",
+      "label": "suspicious",
+      "planted_issue": "custom python + setup.py",
+      "verdict": "REVIEW",
+      "risk_score": 25,
+      "flagged": true,
+      "scan_seconds": 0.0011
+    },
+    {
+      "package": "susp-mismatch",
+      "label": "suspicious",
+      "planted_issue": "PE magic in .json",
+      "verdict": "BLOCK",
+      "risk_score": 80,
+      "flagged": true,
+      "scan_seconds": 0.0013
+    }
+  ],
+  "note": "Synthetic labelled fixtures; validates rules/plumbing, not real-world detection performance. See docs/BENCHMARK.md."
+}

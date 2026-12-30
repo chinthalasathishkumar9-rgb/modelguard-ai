@@ -1,0 +1,3 @@
+# Core scanner: no third-party dependencies (standard library only).
+# Backend API dependencies live in backend/requirements.txt.
+# Optional ML adapters: pip install -e ".[ml]"

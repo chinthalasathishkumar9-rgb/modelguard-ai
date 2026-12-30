@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="430" viewBox="0 0 1080 430" font-family="system-ui,Segoe UI,Roboto,sans-serif">
+<rect width="1080" height="430" fill="#0d1117"/>
+<text x="40" y="48" fill="#e6edf3" font-size="28" font-weight="800">🛡️ ModelGuard AI</text>
+<text x="40" y="76" fill="#8b949e" font-size="15">Secure Before You Deploy — open-weight model security &amp; risk assessment</text>
+<g font-size="14">
+<rect x="40" y="120" width="210" height="86" rx="12" fill="#161b22" stroke="#58a6ff"/>
+<text x="60" y="152" fill="#e6edf3" font-weight="700">React Dashboard</text>
+<text x="60" y="176" fill="#8b949e">upload · history · compare</text>
+<rect x="300" y="120" width="210" height="86" rx="12" fill="#161b22" stroke="#58a6ff"/>
+<text x="320" y="152" fill="#e6edf3" font-weight="700">FastAPI API</text>
+<text x="320" y="176" fill="#8b949e">auth-ready · jobs · reports</text>
+<rect x="300" y="250" width="210" height="70" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="320" y="280" fill="#e6edf3" font-weight="700">SQLite / PostgreSQL</text>
+<text x="320" y="302" fill="#8b949e">scans · findings · audit</text>
+<rect x="560" y="105" width="480" height="275" rx="14" fill="#11161d" stroke="#f85149" stroke-dasharray="6 4"/>
+<text x="580" y="134" fill="#f85149" font-weight="700">ISOLATED SCAN WORKER — no network · timeouts · limits</text>
+<rect x="580" y="152" width="210" height="62" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="596" y="180" fill="#e6edf3" font-weight="700">1 · File scanner</text>
+<text x="596" y="200" fill="#8b949e">pickle opcodes · hashes</text>
+<rect x="810" y="152" width="210" height="62" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="826" y="180" fill="#e6edf3" font-weight="700">2 · Backdoor engine</text>
+<text x="826" y="200" fill="#8b949e">triggers · ASR · divergence</text>
+<rect x="580" y="230" width="210" height="62" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="596" y="258" fill="#e6edf3" font-weight="700">3 · Leakage analyzer</text>
+<text x="596" y="278" fill="#8b949e">synthetic probes · masked</text>
+<rect x="810" y="230" width="210" height="62" rx="10" fill="#161b22" stroke="#3fb950"/>
+<text x="826" y="258" fill="#e6edf3" font-weight="700">4 · AI Bill of Materials</text>
+<text x="826" y="278" fill="#8b949e">JSON + HTML · risk score</text>
+<text x="580" y="336" fill="#8b949e">Nothing untrusted is executed or deserialized during a scan.</text>
+<text x="580" y="360" fill="#8b949e">Score = assessment, not proof of safety.</text>
+</g>
+<g stroke="#58a6ff" stroke-width="2" fill="none">
+<path d="M250 163 H300"/><path d="M405 206 V250"/><path d="M510 163 H560"/>
+</g>
+<g fill="#58a6ff"><path d="M292 157 l10 6 -10 6z"/><path d="M552 157 l10 6 -10 6z"/></g>
+</svg>

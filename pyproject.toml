@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelguard-ai"
+version = "1.0.0"
+description = "Open-weight AI model security & risk assessment platform — Secure Before You Deploy."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Chinthala Sathish Kumar" }]
+keywords = ["ai-security", "mlsecops", "model-scanner", "safetensors", "backdoor-detection"]
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn[standard]>=0.29", "python-multipart>=0.0.9", "pydantic>=2.6"]
+ml = ["torch>=2.2", "transformers>=4.40", "safetensors>=0.4"]
+dev = ["pytest>=8", "ruff>=0.4"]
+
+[project.scripts]
+modelguard = "modelguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]  # long evidence/remediation strings are intentional
+
+[tool.ruff.lint.per-file-ignores]
+"backend/app/main.py" = ["B008"]  # FastAPI File()/Depends() defaults
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

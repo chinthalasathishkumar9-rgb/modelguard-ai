@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>ModelGuard AI report — clean-model</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:system-ui,Segoe UI,Roboto,sans-serif;
+margin:0;padding:32px;max-width:1080px;margin-inline:auto}
+h1{margin-bottom:4px} .muted{color:#8b949e} .mono{font-family:ui-monospace,monospace}
+.card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.bar{height:14px;background:#21262d;border-radius:7px;overflow:hidden}
+.bar>div{height:100%;width:0%;background:#3fb950}
+.sev{color:#0d1117;font-weight:700;border-radius:6px;padding:2px 8px;text-transform:uppercase;
+font-size:12px;white-space:nowrap}
+table{width:100%;border-collapse:collapse} td,th{border-bottom:1px solid #30363d;
+padding:10px;text-align:left;vertical-align:top} .fix{color:#3fb950;margin-top:6px}
+.big{font-size:44px;font-weight:800;color:#3fb950}
+</style></head><body>
+<p class="muted">MODELGUARD AI · SECURE BEFORE YOU DEPLOY</p>
+<h1>clean-model</h1>
+<p class="muted">Generated 2026-12-28T15:23:01.625030+00:00 · schema modelguard.aibom/1.0 ·
+package hash <span class="mono">f6e427c9c6eea466e0f03744…</span></p>
+<div class="card"><div class="big">0/100 · grade A · PASS_WITH_CAVEATS</div>
+<div class="bar"><div></div></div>
+<p>0 confirmed · 0 suspicious ·
+not completed: none</p>
+<ul><li>This score is an evidence-based assessment, not proof the model is safe.</li></ul></div>
+<div class="grid"><div class='card'><h3>Backdoor engine</h3><p>Verdict: <strong>no_trigger_detected</strong></p><p class='muted'>Limited trigger testing cannot rule out all backdoors. A clean result means no tested trigger flipped behaviour — not that the model is backdoor-free.</p></div><div class='card'><h3>Leakage engine</h3><p>Verdict: <strong>no_exposure_detected</strong></p><p class='muted'>Probes use authorised synthetic records. No exposure found means these probes did not elicit the synthetic secrets — it does not prove the model memorised nothing from its real training data.</p></div></div>
+<div class="card"><h2>Findings</h2><table><tr><td colspan="2">No findings.</td></tr></table></div>
+<div class="card"><h2>Files (5)</h2>
+<table><tr><th>Path</th><th>Bytes</th><th>Detected type</th><th>SHA-256</th></tr><tr><td>README.md</td><td>154</td><td>text</td><td class='mono'>ac02f660f31d17b4…</td></tr><tr><td>config.json</td><td>195</td><td>text</td><td class='mono'>06bd6b57da964271…</td></tr><tr><td>model.safetensors</td><td>412</td><td>binary</td><td class='mono'>f51e90975ac82431…</td></tr><tr><td>requirements.txt</td><td>53</td><td>text</td><td class='mono'>59bed109bf8e3fa1…</td></tr><tr><td>tokenizer_config.json</td><td>35</td><td>text</td><td class='mono'>1399a6e768cf30d9…</td></tr></table></div>
+<div class="card"><h2>Caveats</h2><ul><li>Risk score is an evidence-based assessment, not proof of safety.</li><li>Limited trigger testing cannot rule out all backdoors.</li><li>Leakage probes use authorised synthetic records only; evidence is masked.</li><li>Untrusted packages were inspected statically — nothing was executed or deserialized during this scan.</li></ul></div>
+</body></html>

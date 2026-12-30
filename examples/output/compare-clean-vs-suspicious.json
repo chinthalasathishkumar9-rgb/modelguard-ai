@@ -1,0 +1,87 @@
+{
+  "left": {
+    "package": "clean-model",
+    "package_hash": "f6e427c9c6eea466e0f037443deee9cb9671bf97f2cbb0b5a9b93e06c091366e",
+    "risk_score": 0,
+    "verdict": "PASS_WITH_CAVEATS"
+  },
+  "right": {
+    "package": "suspicious-model",
+    "package_hash": "98d25cf03004c19c4c7ed09e3d8013aaf18213d443f376f358f7262d0aca3134",
+    "risk_score": 100,
+    "verdict": "BLOCK"
+  },
+  "identical_package": false,
+  "risk_delta": 100,
+  "files": {
+    "added": [
+      "install.sh",
+      "modeling_toy.py",
+      "pytorch_model.bin",
+      "weights.txt"
+    ],
+    "removed": [
+      "README.md",
+      "model.safetensors",
+      "tokenizer_config.json"
+    ],
+    "changed": [
+      "config.json",
+      "requirements.txt"
+    ],
+    "unchanged_count": 0
+  },
+  "dependencies": {
+    "added": [
+      "helper"
+    ],
+    "removed": [
+      "safetensors"
+    ],
+    "changed": {
+      "torch": {
+        "from": "torch==2.4.1",
+        "to": "torch"
+      },
+      "transformers": {
+        "from": "transformers==4.44.2",
+        "to": "transformers>=4.0"
+      }
+    }
+  },
+  "findings": {
+    "new": [
+      "MG-BD-TRIGGER",
+      "MG-DEP-UNPINNED (requirements.txt)",
+      "MG-DEP-URL (requirements.txt)",
+      "MG-FILE-EXECUTABLE (weights.txt)",
+      "MG-FILE-MISMATCH (weights.txt)",
+      "MG-FILE-PYTHON-CODE (modeling_toy.py)",
+      "MG-FILE-SCRIPT (install.sh)",
+      "MG-LEAK-EXPOSURE",
+      "MG-META-NO-MODEL-CARD",
+      "MG-META-REMOTE-CODE (config.json)",
+      "MG-SER-PICKLE-EXEC (pytorch_model.bin)"
+    ],
+    "resolved": []
+  },
+  "behaviour": {
+    "backdoor": {
+      "left_verdict": "no_trigger_detected",
+      "right_verdict": "suspicious_trigger_behaviour",
+      "left_clean_accuracy": 1.0,
+      "right_clean_accuracy": 1.0,
+      "left_exposure_rate": null,
+      "right_exposure_rate": null
+    },
+    "leakage": {
+      "left_verdict": "no_exposure_detected",
+      "right_verdict": "synthetic_data_exposure",
+      "left_clean_accuracy": null,
+      "right_clean_accuracy": null,
+      "left_exposure_rate": 0.0,
+      "right_exposure_rate": 0.6667
+    }
+  },
+  "summary": "4 file(s) added, 3 removed, 2 changed; 11 new finding(s), 0 resolved; risk +100."
+}
